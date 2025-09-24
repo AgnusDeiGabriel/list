@@ -1,0 +1,14 @@
+/home/keno/mercredi_24/test/bin/Debug/net8.0/test
+/home/keno/mercredi_24/test/bin/Debug/net8.0/test.deps.json
+/home/keno/mercredi_24/test/bin/Debug/net8.0/test.runtimeconfig.json
+/home/keno/mercredi_24/test/bin/Debug/net8.0/test.dll
+/home/keno/mercredi_24/test/bin/Debug/net8.0/test.pdb
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.GeneratedMSBuildEditorConfig.editorconfig
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.AssemblyInfoInputs.cache
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.AssemblyInfo.cs
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.csproj.CoreCompileInputs.cache
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.dll
+/home/keno/mercredi_24/test/obj/Debug/net8.0/refint/test.dll
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.pdb
+/home/keno/mercredi_24/test/obj/Debug/net8.0/test.genruntimeconfig.cache
+/home/keno/mercredi_24/test/obj/Debug/net8.0/ref/test.dll
